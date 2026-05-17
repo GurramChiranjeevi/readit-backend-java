@@ -35,7 +35,6 @@ public class LikeService {
         Query query = new Query(
                 Criteria.where("_id").is(postId)
         );
-
         Update update = new Update()
                 .inc("likes", by);
 
